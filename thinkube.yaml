@@ -24,6 +24,7 @@ spec:
     container: inference
     driver: per-model-pod
     tier: performance
+    gpu_memory_share: true
     # SGLang answers /v1/messages itself; Anthropic requests reach it unchanged.
     anthropic_messages: true
 
